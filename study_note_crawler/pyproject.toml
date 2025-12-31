@@ -1,0 +1,17 @@
+[project]
+name = "study_note_crawler"
+version = "0.1.0"
+description = "A crawler that generates Zero-to-Hero study notes from a URL"
+authors = [{ name = "Jules", email = "jules@example.com" }]
+requires-python = ">=3.10,<=3.13"
+dependencies = [
+    "crewai[tools]>=0.85.0",
+    "crewai-tools>=0.4.6",
+]
+
+[project.scripts]
+study_note_crawler = "study_note_crawler.main:run"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
